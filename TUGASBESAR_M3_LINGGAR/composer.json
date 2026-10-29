@@ -1,0 +1,15 @@
+{
+    "name": "lingg/wad_topa_tb_m2_linggar_102022500266",
+    "autoload": {
+        "psr-4": {
+            "Lingg\\WadTopaTbM2Linggar102022500266\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "iWhisker",
+            "email": "linggarpratama234@gmail.com"
+        }
+    ],
+    "require": {}
+}

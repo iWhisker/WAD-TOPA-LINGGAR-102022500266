@@ -1,0 +1,43 @@
+.Grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  padding-top: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.08)!important;
+}
+
+.profile {
+  align-items: center;
+  height: 110px;
+  width: 110px;
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.foto {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  background-color: #e9ecef;
+}
+
+.info p {
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}

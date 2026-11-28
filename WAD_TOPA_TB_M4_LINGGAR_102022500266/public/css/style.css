@@ -1,0 +1,201 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fce7f3;
+  margin: 0;
+  color: #333;
+}
+
+/* Navbar */
+.app-navbar {
+  background: #ffffff;
+  border-bottom: 2px solid #ffc8e4;
+}
+
+.app-navbar .navbar-brand {
+  color: #a0005a;
+  font-weight: 700;
+}
+
+.app-navbar .navbar-brand:hover {
+  color: #c00068;
+}
+
+/* Kontainer utama */
+.content-card {
+  max-width: 1200px;
+  margin: 24px auto 40px;
+  background: #ffffff;
+  padding: 36px;
+  border-radius: 8px;
+}
+
+.page-title {
+  color: #a0005a;
+  margin: 0;
+}
+
+.page-subtitle {
+  color: #c00068;
+}
+
+.section-divider {
+  border: 0;
+  border-top: 2px solid #ffc8e4;
+  margin: 24px 0;
+  opacity: 1;
+}
+
+/* Kotak form */
+.form-box {
+  background: #fff0f3;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.form-box .form-label {
+  color: #333;
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #ffb3cc;
+  border-radius: 5px;
+  background: #ffffff;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #e91e4d;
+  box-shadow: none;
+}
+
+/* Tombol aksi */
+.btn-accent {
+  background: #e91e4d;
+  border: 0;
+  color: #ffffff;
+  border-radius: 5px;
+}
+
+.btn-accent:hover {
+  background: #cf1743;
+  color: #ffffff;
+}
+
+.btn-accent-outline {
+  background: #ffffff;
+  border: 1px solid #e91e4d;
+  color: #e91e4d;
+  border-radius: 5px;
+}
+
+.btn-accent-outline:hover {
+  background: #fff0f3;
+  color: #a0005a;
+}
+
+.btn-edit {
+  background: #f0a000;
+  border: 0;
+  color: #ffffff;
+  border-radius: 5px;
+}
+
+.btn-edit:hover {
+  background: #d68f00;
+  color: #ffffff;
+}
+
+.btn-cancel {
+  background: #777777;
+  border: 0;
+  color: #ffffff;
+  border-radius: 5px;
+}
+
+.btn-cancel:hover {
+  background: #616161;
+  color: #ffffff;
+}
+
+/* Alert notifikasi sukses */
+.alert-success-custom {
+  background: #d1fae5;
+  color: #065f46;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 5px;
+}
+
+/* Grid Kartu Teknisi */
+.Grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+  gap: 16px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #ffffff;
+  border: 1px solid #ffd0e4;
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.profile {
+  align-items: center;
+  height: 92px;
+  width: 92px;
+  background: #fff0f3;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.foto {
+  height: 92px;
+  width: 92px;
+  border-radius: 50%;
+  background-color: #fce7f3;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.info-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 4px;
+  font-size: 0.92rem;
+}
+
+.info-label {
+  font-weight: 700;
+  min-width: 72px;
+  flex-shrink: 0;
+}
+
+.info-value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+  .content-card {
+    margin: 10px;
+    padding: 16px;
+  }
+}
